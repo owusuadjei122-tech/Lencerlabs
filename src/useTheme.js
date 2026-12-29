@@ -6,7 +6,7 @@ function read() {
     const s = localStorage.getItem(KEY)
     if (s === 'dark' || s === 'light') return s
   } catch (e) { /* storage can be blocked */ }
-  return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return 'light'
 }
 
 export default function useTheme() {
