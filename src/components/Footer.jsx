@@ -1,0 +1,12 @@
+import A from './A'
+import { LENCERLY_URL, SUPPORT_EMAIL, SOCIALS } from '../config'
+
+export default function Footer() {
+  return (
+    <>
+<footer className="ftx"><div className="wrapx" style={{position:"relative",zIndex:"2"}}><div className="ftop"><A className="lgx" href="/"><svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true"><use href="#llw" /></svg><span className="wm" style={{fontSize:"24px",color:"#fff"}}>lencer<b>labs</b></span></A><div className="soc"><a href={SOCIALS.x} target="_blank" rel="noopener noreferrer" aria-label="Lencer Labs on X"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" /></svg></a><a href={SOCIALS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Lencer Labs on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /></svg></a><a href={SOCIALS.linkedin} target="_blank" rel="noopener noreferrer" aria-label="Lencer Labs on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.5M12 17v-4a3 3 0 016 0v4M12 10v7" /></svg></a></div></div>
+<div className="fg"><div><p className="ftl">Software that people rely on. Made in Ghana.</p><A className="mail" href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</A></div><div><h5>Products</h5><A href={LENCERLY_URL}>Lencerly</A><A href="#products">Hospital management</A><A href="#products">Clinic &amp; health records</A><A href="#products">Inventory &amp; sales</A></div><div><h5>Services</h5><A href="#services">Management systems</A><A href="#services">Websites</A><A href="#services">Mobile &amp; web apps</A><A href="#services">Product design</A></div><div><h5>Company</h5><A href="/#about">About</A><A href="/work">Work</A><A href="#contact">Contact</A><A href="/privacy">Privacy</A><A href="/terms">Terms</A></div></div>
+<div className="fb"><span>© 2026 Lencer Labs. All rights reserved.</span><span>Made in Ghana</span></div></div><div className="fwm" aria-hidden="true">lencerlabs</div></footer>
+    </>
+  )
+}

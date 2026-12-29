@@ -1,0 +1,11 @@
+
+export default function Principles() {
+  return (
+    <>
+<section className="blk"><div className="wrapx"><div className="pr3">
+<div className="pb p1"><span className="big">Fast.</span><div className="pba"><svg viewBox="0 0 220 170" width="100%" height="150" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="120" cy="90" r="64" fill="rgba(255,255,255,.14)" /><path d="M120 24c28 16 38 50 28 86l-28 18-28-18c-10-36 0-70 28-86z" fill="#fff" /><circle cx="120" cy="70" r="12" fill="#4B4FE8" /><path d="M92 110l-24 22 8-30zM148 110l24 22-8-30z" fill="#FF7A59" /><path d="M110 134c0 14 4 24 10 32 6-8 10-18 10-32z" fill="#FFC15A" /></svg></div><p>We ship in small steps, so you see real progress every week.</p></div>
+<div className="pb p2"><span className="big">Reliable.</span><div className="pba"><svg viewBox="0 0 220 170" width="100%" height="150" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="110" cy="90" r="64" fill="rgba(18,19,26,.1)" /><path d="M110 30l50 16v38c0 32-22 52-50 64-28-12-50-32-50-64V46z" fill="#12131A" /><path d="M88 90l16 16 30-34" fill="none" stroke="#FFC15A" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" /></svg></div><p>Tested, monitored and supported, so your software works when you need it.</p></div>
+<div className="pb p3"><span className="big">Professional.</span><div className="pba"><svg viewBox="0 0 220 170" width="100%" height="150" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="110" cy="90" r="64" fill="rgba(255,255,255,.08)" /><rect x="50" y="52" width="120" height="84" rx="14" fill="#fff" /><rect x="50" y="52" width="120" height="26" rx="14" fill="#FF7A59" /><rect x="50" y="64" width="120" height="14" fill="#FF7A59" /><rect x="66" y="92" width="70.0" height="6" rx="3.0" fill="#E6E8F2" /><rect x="66" y="104" width="57.400000000000006" height="6" rx="3.0" fill="#E6E8F2" /><rect x="66" y="116" width="44.800000000000004" height="6" rx="3.0" fill="#E6E8F2" /><circle cx="150" cy="116" r="14" fill="#7BE3A5" /><path d="M143 116l5 5 9-10" fill="none" stroke="#12131A" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /></svg></div><p>Clear communication, honest timelines and work we are proud to put our name on.</p></div></div></div></section>
+    </>
+  )
+}
