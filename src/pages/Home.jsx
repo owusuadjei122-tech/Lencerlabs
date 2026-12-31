@@ -9,6 +9,7 @@ import Principles from '../components/Principles'
 import About from '../components/About'
 import ContactCta from '../components/ContactCta'
 import Footer from '../components/Footer'
+import BrandIntro from '../components/BrandIntro'
 import usePageMeta from '../usePageMeta'
 
 export default function Home() {
@@ -31,6 +32,7 @@ export default function Home() {
         <ContactCta />
       </main>
       <Footer />
+      <BrandIntro />
     </>
   )
 }
